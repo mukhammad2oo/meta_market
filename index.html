@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meta Market — Oziq-ovqat mahsulotlari onlayn do‘koni</title>
+    <meta name="description" content="Yangi va sifatli oziq-ovqat mahsulotlari bir joyda! Sut, go‘sht, sabzavotlar, mevalar, ichimliklar va boshqa mahsulotlarni onlayn buyurtma qiling.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span><i class="fas fa-truck"></i> Toshkent bo‘ylab tez yetkazib berish</span>
+                <span class="top-bar-divider">|</span>
+                <span><i class="fas fa-clock"></i> Har kuni 08:00 – 23:00</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="tel:+998901234567"><i class="fas fa-phone-alt"></i> +998 90 123 45 67</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar (Yuqori menyu) -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                <div class="logo-text">
+                    <span class="logo-name">Meta Market</span>
+                    <span class="logo-sub">Oziq-ovqat do‘koni</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+                <a href="#home" class="nav-link active">Bosh sahifa</a>
+                <a href="#products" class="nav-link">Barcha mahsulotlar</a>
+                <a href="#categories" class="nav-link">Kategoriyalar</a>
+                <a href="#about" class="nav-link">Biz haqimizda</a>
+                <a href="#contact" class="nav-link">Aloqa</a>
+            </nav>
+
+            <div class="nav-actions">
+                <form class="nav-search" id="navSearchForm" role="search">
+                    <input type="text" id="navSearchInput" placeholder="Mahsulot qidirish..." aria-label="Mahsulot qidirish">
+                    <button type="submit" aria-label="Qidirish"><i class="fas fa-search"></i></button>
+                </form>
+
+                <button type="button" class="cart-btn" id="openCartBtn" aria-label="Savatchani ochish">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-btn-label">Savatcha</span>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+
+                <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Menyuni ochish" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Search Bar -->
+        <div class="mobile-search-wrap">
+            <div class="container">
+                <form class="mobile-search-form" id="mobileSearchForm" role="search">
+                    <input type="text" id="mobileSearchInput" placeholder="Mahsulot nomini kiriting..." aria-label="Mahsulot qidirish">
+                    <button type="submit" aria-label="Qidirish"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+    <aside class="mobile-nav" id="mobileNav" aria-label="Mobil menyu">
+        <div class="mobile-nav-header">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                <span class="logo-name">Meta Market</span>
+            </div>
+            <button type="button" class="icon-close-btn" id="closeMobileNavBtn" aria-label="Yopish">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="#home" class="mobile-nav-link"><i class="fas fa-home"></i> Bosh sahifa</a>
+            <a href="#products" class="mobile-nav-link"><i class="fas fa-th-large"></i> Barcha mahsulotlar</a>
+            <a href="#categories" class="mobile-nav-link"><i class="fas fa-list"></i> Kategoriyalar</a>
+            <a href="#bestsellers" class="mobile-nav-link"><i class="fas fa-fire"></i> Eng ko‘p sotiladiganlar</a>
+            <a href="#about" class="mobile-nav-link"><i class="fas fa-info-circle"></i> Biz haqimizda</a>
+            <a href="#contact" class="mobile-nav-link"><i class="fas fa-phone-alt"></i> Aloqa</a>
+        </nav>
+    </aside>
+
+    <main>
+        <!-- Hero Section (Bosh sahifa) -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-pill"><i class="fas fa-check-circle"></i> 100% yangi va saralangan mahsulotlar</span>
+                    <h1>Yangi va sifatli mahsulotlar bir joyda!</h1>
+                    <p class="hero-desc">
+                        Har kuni yangi keltiriladigan sut, halol go‘sht, sarxil sabzavotlar, shirin mevalar va kundalik oziq-ovqat mahsulotlarini qulay miqdorda tanlang va uyingizgacha buyurtma bering.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-primary btn-lg">
+                            <i class="fas fa-shopping-basket"></i> Mahsulotlarni ko‘rish
+                        </a>
+                        <a href="#bestsellers" class="btn btn-outline btn-lg">
+                            <i class="fas fa-star"></i> Ommabop mahsulotlar
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <strong>34+</strong>
+                            <span>Turdagi mahsulot</span>
+                        </div>
+                        <div class="hero-stat">
+                            <strong>45 daq</strong>
+                            <span>Tez yetkazish</span>
+                        </div>
+                        <div class="hero-stat">
+                            <strong>100%</strong>
+                            <span>Sifat kafolati</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="Yangi oziq-ovqat mahsulotlari" class="hero-image">
+                    <div class="hero-badge-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <strong>Sifat nazorati</strong>
+                            <span>Har kuni yangi zaxira</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo / Discount Banner (Aksiya va chegirmalar) -->
+        <section class="promo-section">
+            <div class="container">
+                <div class="promo-banner">
+                    <div class="promo-banner-content">
+                        <span class="promo-tag"><i class="fas fa-tags"></i> HAFTALIK AKSIYA</span>
+                        <h2>150 000 so‘mdan yuqori buyurtmalarga yetkazib berish BEPUL!</h2>
+                        <p>Yangi mavsum mevalari va tabiiy sut mahsulotlariga maxsus qulay narxlar amal qilmoqda.</p>
+                    </div>
+                    <div class="promo-banner-action">
+                        <button type="button" class="btn btn-white btn-lg" id="promoFilterBtn">
+                            <i class="fas fa-apple-alt"></i> Mevalarni ko‘rish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bestsellers Section (Eng ko‘p sotiladigan mahsulotlar) -->
+        <section class="section bestsellers-section" id="bestsellers">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-subtitle">Xaridorlar tanlovi</span>
+                        <h2 class="section-title">Eng ko‘p sotiladigan mahsulotlar</h2>
+                    </div>
+                    <a href="#products" class="section-link">Barchasini ko‘rish <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="products-grid" id="bestsellersGrid">
+                    <!-- Rendered dynamically via script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section (Kategoriyalar) -->
+        <section class="section categories-section" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-subtitle">Bo‘limlar bo‘yicha tanlang</span>
+                        <h2 class="section-title">Mahsulot kategoriyalari</h2>
+                    </div>
+                </div>
+                <div class="categories-grid" id="categoriesGrid">
+                    <!-- Rendered dynamically via script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- All Products Section (Barcha mahsulotlar + Qidiruv va saralash) -->
+        <section class="section products-section" id="products">
+            <div class="container">
+                <div class="section-header products-header">
+                    <div>
+                        <span class="section-subtitle">Katalog</span>
+                        <h2 class="section-title" id="currentCategoryTitle">Barcha mahsulotlar</h2>
+                    </div>
+                    <div class="products-count" id="productsCount">34 ta mahsulot</div>
+                </div>
+
+                <!-- Filter, Search & Sort Controls -->
+                <div class="catalog-toolbar">
+                    <div class="toolbar-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="catalogSearchInput" placeholder="Mahsulot nomi bo‘yicha qidirish..." aria-label="Katalogdan qidirish">
+                        <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Qidiruvni tozalash" hidden>
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+
+                    <div class="toolbar-sort">
+                        <label for="sortSelect"><i class="fas fa-sort-amount-down"></i> Saralash:</label>
+                        <select id="sortSelect" aria-label="Narx bo‘yicha saralash">
+                            <option value="default">Standart tartib</option>
+                            <option value="price-asc">Arzonidan qimmatiga</option>
+                            <option value="price-desc">Qimmatidan arzoniga</option>
+                            <option value="name-asc">Nomi bo‘yicha (A–Z)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Quick Category Filter Pills -->
+                <div class="category-pills" id="categoryPills">
+                    <!-- Rendered dynamically via script.js -->
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Rendered dynamically via script.js -->
+                </div>
+
+                <!-- Empty Search State -->
+                <div class="empty-state" id="emptyProductsState" hidden>
+                    <i class="fas fa-search"></i>
+                    <h3>Hech qanday mahsulot topilmadi</h3>
+                    <p>Boshqa kalit so‘z kiritib ko‘ring yoki barcha kategoriyalarni tanlang.</p>
+                    <button type="button" class="btn btn-primary" id="resetFiltersBtn">
+                        <i class="fas fa-redo"></i> Filtrlarni tozalash
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (Biz haqimizda) -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="section-subtitle">Nega aynan biz?</span>
+                    <h2 class="section-title">Biz haqimizda</h2>
+                    <p class="section-lead">
+                        Meta Market — oilangiz dasturxoni uchun eng toza, sifatli va hamyonbop oziq-ovqat mahsulotlarini tezkor yetkazib beruvchi zamonaviy onlayn do‘kon.
+                    </p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+                        <h3>Har kuni yangi mahsulot</h3>
+                        <p>Meva, sabzavot va sut mahsulotlari har tong bevosita fermer va ishonchli yetkazib beruvchilardan keltiriladi.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-balance-scale"></i></div>
+                        <h3>Aniq o‘lchov va vazn</h3>
+                        <p>Gramm, kilogramm, litr yoki dona bo‘yicha o‘zingizga kerakli aniq miqdorni tanlang — ortiqcha to‘lovsiz.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <h3>Tezkor yetkazib berish</h3>
+                        <p>Buyurtmangiz tasdiqlangach, kuryerlarimiz mahsulotlarni qisqa vaqt ichida eshigingizgacha yetkazib beradi.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <h3>Qulay aloqa va xizmat</h3>
+                        <p>Har bir buyurtma Telegram orqali operatorlarimizga darhol yetib boradi va tezda rasmiylashtiriladi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section (Aloqa) -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <span class="section-subtitle">Bog‘lanish</span>
+                        <h2 class="section-title">Savollaringiz bormi? Biz bilan bog‘laning</h2>
+                        <p>Buyurtmalar, yetkazib berish va hamkorlik bo‘yicha har kuni soat 08:00 dan 23:00 gacha murojaat qilishingiz mumkin.</p>
+
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <span>Telefon raqam</span>
+                                    <a href="tel:+998901234567">+998 90 123 45 67</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <span>Manzil</span>
+                                    <strong>Toshkent shahri, Chilonzor tumani, 5-mavze</strong>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+                                <div>
+                                    <span>Ish vaqti</span>
+                                    <strong>Har kuni: 08:00 – 23:00</strong>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fab fa-telegram-plane"></i></div>
+                                <div>
+                                    <span>Telegram buyurtma</span>
+                                    <strong>Avtomatik onlayn qabul (24/7)</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-cta-box">
+                        <div class="contact-cta-icon"><i class="fas fa-shopping-basket"></i></div>
+                        <h3>Hoziroq xaridni boshlang</h3>
+                        <p>Kerakli mahsulotlarni savatchaga qo‘shing va bir necha soniyada buyurtma bering.</p>
+                        <a href="#products" class="btn btn-primary btn-lg">
+                            <i class="fas fa-arrow-up"></i> Katalogga o‘tish
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-icon"><i class="fas fa-leaf"></i></span>
+                    <div class="logo-text">
+                        <span class="logo-name">Meta Market</span>
+                        <span class="logo-sub">Oziq-ovqat do‘koni</span>
+                    </div>
+                </a>
+                <p>Yangi va sifatli oziq-ovqat mahsulotlari onlayn do‘koni. Qulay narxlar, aniq o‘lchov va ishonchli yetkazib berish.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Bo‘limlar</h4>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#products">Barcha mahsulotlar</a></li>
+                    <li><a href="#bestsellers">Ommabop mahsulotlar</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Kategoriyalar</h4>
+                <ul id="footerCategoriesList">
+                    <li><a href="#products" data-footer-cat="sut-mahsulotlari">Sut va sut mahsulotlari</a></li>
+                    <li><a href="#products" data-footer-cat="gosht">Go‘sht mahsulotlari</a></li>
+                    <li><a href="#products" data-footer-cat="sabzavotlar">Sabzavotlar</a></li>
+                    <li><a href="#products" data-footer-cat="mevalar">Mevalar</a></li>
+                    <li><a href="#products" data-footer-cat="ichimliklar">Ichimliklar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Aloqa ma'lumotlari</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fas fa-phone-alt"></i> +998 90 123 45 67</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Toshkent shahri, Chilonzor</li>
+                    <li><i class="fas fa-clock"></i> Har kuni 08:00 – 23:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 Meta Market. Barcha huquqlar himoyalangan.</p>
+                <p>Sifatli oziq-ovqat mahsulotlari onlayn do‘koni</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Slide-over Drawer (Savatcha) -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Savatcha">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Savatcha <span class="cart-header-count" id="cartHeaderCount">(0)</span></h3>
+            <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Savatchani yopish">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="cart-body" id="cartItemsContainer">
+            <!-- Rendered dynamically via script.js -->
+        </div>
+
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-summary-row">
+                <span>Mahsulotlar soni:</span>
+                <strong id="cartTotalItems">0 ta</strong>
+            </div>
+            <div class="cart-summary-row cart-total-row">
+                <span>Umumiy summa:</span>
+                <strong id="cartTotalPrice">0 so‘m</strong>
+            </div>
+            <button type="button" class="btn btn-primary btn-block btn-lg" id="proceedCheckoutBtn">
+                <i class="fas fa-check-circle"></i> Buyurtmani rasmiylashtirish
+            </button>
+            <button type="button" class="btn btn-ghost btn-block" id="clearCartBtn">
+                <i class="fas fa-trash-alt"></i> Savatchani tozalash
+            </button>
+        </div>
+    </aside>
+
+    <!-- Checkout Modal (Buyurtmani rasmiylashtirish) -->
+    <div class="modal-overlay" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle" hidden>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h3 id="checkoutModalTitle"><i class="fas fa-clipboard-check"></i> Buyurtmani rasmiylashtirish</h3>
+                <button type="button" class="icon-close-btn" id="closeCheckoutModalBtn" aria-label="Yopish">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="modal-body" id="checkoutFormView">
+                <!-- Order Review Before Submit -->
+                <div class="checkout-summary">
+                    <h4><i class="fas fa-box-open"></i> Sizning buyurtmangiz</h4>
+                    <div class="checkout-items-list" id="checkoutItemsList">
+                        <!-- Rendered dynamically via script.js -->
+                    </div>
+                    <div class="checkout-total-bar">
+                        <span>Jami to‘lov summasi:</span>
+                        <strong id="checkoutGrandTotal">0 so‘m</strong>
+                    </div>
+                </div>
+
+                <!-- Error Alert Banner -->
+                <div class="alert alert-error" id="checkoutErrorAlert" hidden>
+                    <i class="fas fa-exclamation-circle"></i>
+                    <span id="checkoutErrorText"></span>
+                </div>
+
+                <!-- Customer Info Form -->
+                <form id="checkoutForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Ismi <span class="required">*</span></label>
+                            <input type="text" id="firstName" name="firstName" placeholder="Masalan: Ali" autocomplete="given-name" required>
+                            <small class="field-error" id="firstNameError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Familiyasi <span class="required">*</span></label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Masalan: Valiyev" autocomplete="family-name" required>
+                            <small class="field-error" id="lastNameError"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefon raqami <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" value="+998" placeholder="+998 90 123 45 67" autocomplete="tel" required>
+                        <small class="field-hint">Format: +998901234567</small>
+                        <small class="field-error" id="phoneError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Yetkazib berish manzili <span class="required">*</span></label>
+                        <input type="text" id="address" name="address" placeholder="Shahar, tuman, ko‘cha, uy/xonadon raqami" autocomplete="street-address" required>
+                        <small class="field-error" id="addressError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment">Qo‘shimcha izoh <span class="optional">(ixtiyoriy)</span></label>
+                        <textarea id="comment" name="comment" rows="3" placeholder="Masalan: Yetib kelishdan oldin qo‘ng‘iroq qiling..."></textarea>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button type="button" class="btn btn-outline" id="cancelCheckoutBtn">Bekor qilish</button>
+                        <button type="submit" class="btn btn-primary btn-lg" id="confirmOrderBtn">
+                            <i class="fas fa-paper-plane"></i> Buyurtmani tasdiqlash
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Order Success State -->
+            <div class="modal-body order-success-view" id="orderSuccessView" hidden>
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Buyurtmangiz muvaffaqiyatli qabul qilindi!</h3>
+                <p id="orderSuccessMessage">Buyurtma ma'lumotlari operatorlarimizga yuborildi. Tez orada siz bilan bog‘lanamiz.</p>
+                <div class="success-details" id="orderSuccessDetails"></div>
+                <button type="button" class="btn btn-primary btn-lg" id="closeSuccessBtn">
+                    <i class="fas fa-shopping-bag"></i> Xaridni davom ettirish
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" crossorigin="anonymous"></script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
